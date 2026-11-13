@@ -1,26 +1,21 @@
 ---
-title: "Known Problems"
-description: "Known problems with T3AI (EXT:ns_t3ai) and how to solve them, for example new default prompts that are missing after an update."
+title: "Known limitations"
+description: "Known limitations of T3AI 14.7.0 and what to do about them."
 keywords:
   - "TYPO3"
-  - "T3Planet"
   - "T3AI"
-  - "Known Problems"
-sidebarTitle: "Known Problems"
+  - "Known problems"
+sidebarTitle: "Known limitations"
 ---
 
-## New default prompts are missing after an update
+Things that work differently than you might expect, and what to do.
 
-The default prompts (type **System** in [AI Prompts](/en/latest/ExtNsT3AI/Prompts/Index)) are delivered with T3AI and AI Foundation, so an update brings new default prompts automatically. If a T3AI window or the AI Prompts list still shows the old set:
+| Situation | What to do |
+|---|---|
+| Reports are empty on a new site | Your pages have not been checked yet. Click **Rescan**, or add the [Site scan](/en/latest/ExtNsT3AI/Configuration/SchedulerAndCLI/Index#site-scan) background job |
+| The Translation tab shows nothing | Your site needs at least two languages. Add one in Site Management > Sites |
+| **Write a news article** does not work | It needs the News extension. Install it, or turn the card off in the [Pages card](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index#pages) |
+| An image source is missing | Image sources only appear after you add their key in the [Media (images) card](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index#media-images) |
+| You want to allow only one button, not a whole tab | Access is set per tab. Use separate editor groups per area. See [Permissions](/en/latest/ExtNsT3AI/Configuration/Permissions/Index) |
 
-1. Check that AI Foundation (`EXT:ns_t3af`) was updated together with T3AI.
-2. Go to **Admin Tools > Maintenance** and click **Flush TYPO3 and PHP Cache**.
-3. Reload the backend.
-
-Your custom prompts are kept.
-
-## Report problems
-
-For other issues, open a ticket at [t3planet.de/support](https://t3planet.de/support) with your TYPO3, PHP, and T3AI versions and the exact error text.
-
-**Related:** [FAQ](/en/latest/ExtNsT3AI/FAQ/Index) · [Prompts](/en/latest/ExtNsT3AI/Prompts/Index)
+Something else? Contact [Support](/en/latest/ExtNsT3AI/Support).

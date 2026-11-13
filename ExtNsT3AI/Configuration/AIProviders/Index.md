@@ -1,63 +1,75 @@
 ---
-title: "AI provider & API keys"
-description: "Choose the AI Provider Mode, add the AI providers T3AI uses for text, translation, and images, and set the default provider in AI Foundation."
+title: "AI providers, API keys & credits"
+description: "Connect AI providers for T3AI 14.7.0 in AI Foundation 2.0.6: add a provider, test the connection, choose the default and a fallback, use DeepL or Google for translation, or use T3Planet Credits instead of own keys."
 keywords:
   - "TYPO3"
-  - "T3Planet"
   - "T3AI"
   - "AI Providers"
-  - "API keys"
-sidebarTitle: "AI provider & API keys"
+  - "API key"
+  - "Credits"
+sidebarTitle: "AI providers & credits"
 ---
 
-T3AI has no API key fields of its own. All T3AI features use the providers in **AI Universe > AI Foundation > AI Providers**.
+Every AI feature needs an **AI provider**: the company whose AI does the work, for example OpenAI (ChatGPT), Mistral, Google Gemini or DeepL. Here you choose how you pay for AI and which providers T3AI may use.
 
-<div className="t3-embed"><iframe src="https://app.supademo.com/embed/cmrbo0w7i0d96qmo57ifnabvz?utm_source=link" loading="lazy" title="T3AF Providers Demo" allow="clipboard-write; fullscreen" frameBorder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe></div>
+## Choose how you pay
 
-## Step 1: Choose the provider mode
+1. Open **AI Universe > AI Foundation**.
+2. Click a page of your site in the page tree.
+3. Click the tab **AI Providers**.
+4. At the top, under **AI Provider Mode**, pick one option.
 
-**AI Provider Mode** applies to all T3AI features:
+| Mode | When you pick it | When you don't |
+|---|---|---|
+| **T3Planet Credits** (recommended) | No setup. You buy credits from T3Planet, or click **Use a claim code**. All features work right away | You must add your own providers below |
+| **Your Own API Keys** (advanced) | You use your own accounts with OpenAI, Mistral, DeepL… An **API key** is the password the AI company gives you. Keys are stored encrypted | Your own keys are not used |
 
-- **Your Own API Keys**: T3AI uses the providers you add with your own API keys. Keys are encrypted at rest.
-- **T3Planet Credits**: T3AI uses T3Planet's hosted AI infrastructure with prepaid credits, so you need no API keys. See [T3Planet Credits](/en/latest/ExtNsT3AF/T3Planet-Credit-System/Index).
+More about credits: [T3Planet Credit System](/en/latest/ExtNsT3AF/T3Planet-Credit-System/Index).
 
-## Step 2: Add your providers
+![AI Providers with mode selection and provider list](./images/providers-list.webp)
 
-1. Click **New Provider**.
-2. Enter an identifier and a display name, then select the **Adapter type**.
-3. Enter the **API key** and the chat or completion model.
-4. Select the capabilities the provider may use, for example `image_generation` for AI images.
-5. Click **Save Provider** and check that the **Connection** column shows **Connected**.
+## Add a provider
 
-Add one provider for each T3AI feature group you use:
+1. Click **+ New Provider**.
+2. Type a short name, for example *OpenAI live*.
+3. Under **Adapter type**, pick the company (OpenAI, Mistral, Gemini, Anthropic, DeepL Translate, Google Translate…).
+4. Paste your **API key**.
+5. Choose the **Model** (the AI version), for example `gpt-4o-mini`. If unsure, keep the suggested one.
+6. Click **Save Provider**.
+7. In the list, the column **Connection** shows **Connected**. Done.
 
-| T3AI feature | Adapter types |
+![Add AI Provider panel](./images/provider-add.webp)
+
+In the list you can also **test** a provider, **edit** it, make it the **default** (star icon) or **delete** it.
+
+## Add a backup provider
+
+You may see: **No fallback chain – requests will error if the default provider fails.** This means: if your main provider has a problem, AI features stop working.
+
+1. Click **Add a fallback provider**.
+2. Add a second provider.
+
+| | What happens if the main provider fails |
 |---|---|
-| Pages, Content, SEO, AI agent, LLM-based translation | OpenAI, Anthropic, Gemini, Mistral, Azure OpenAI, OpenRouter, Ollama, Meta, Hugging-face, Open-responses, Custom / Other |
-| Translation with a dedicated engine | DeepL Translate, Google Translate |
-| AI images | OpenAI (with the `image_generation` capability), Stability AI, MidJourney |
+| **With a backup** | T3AI uses the backup. Editors keep working |
+| **Without a backup** | AI features show an error until the main provider works again |
 
-<Note>
-Stock image libraries (Unsplash, Openverse, Pixabay, Pexels) are not providers. Their keys are entered in the [AI Media card](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index#ai-media).
-</Note>
+## Use a different provider for one feature
 
-## Step 3: Set the default provider
+Each card in [AI Features](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index) has **Default AI provider**. For example, choose DeepL for Translation only. **Inherit global** = use your default provider.
 
-Enable **Set as Default Provider** on the provider that T3AI should use when a feature has no provider of its own. Each T3AI card in AI Features can override it with its own **Default AI provider**.
+## Good to know
 
-Fields, capabilities, testing, and import are described in [AI Providers](/en/latest/ExtNsT3AF/Configuration/AIProviders/Index).
+- **"Select a site first"?** Click a page of your site in the page tree.
+- DeepL and Google Translate are providers too. Pick them in the [Translation card](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index#translation).
+- **Credits used up?** Actions show a message with a link to buy more. Nothing is changed on your pages. See [AI Usage](/en/latest/ExtNsT3AI/Configuration/AIUsageAndLogs/Index).
+- In 14.6.1, API keys were in the T3AI extension settings. Now they are here.
 
-## Where to get API keys
-
-- [OpenAI](https://platform.openai.com/api-keys)
-- [Anthropic (Claude)](https://console.anthropic.com/)
-- [Google Gemini](https://aistudio.google.com/apikey)
-- [Mistral](https://console.mistral.ai/)
-- [Azure OpenAI](https://portal.azure.com/)
-- [DeepL](https://support.deepl.com/hc/en-us/articles/360020695820-API-Key-for-DeepL-s-API)
-- [Google Translate](https://cloud.google.com/docs/authentication/api-keys)
-- [Stability AI](https://platform.stability.ai/account/keys)
-- [MidJourney](https://docs.midjourney.com/)
-- Stock images: [Unsplash](https://unsplash.com/developers), [Openverse](https://api.openverse.org/v1/), [Pixabay](https://pixabay.com/api/docs/), [Pexels](https://www.pexels.com/api/)
-
-**Related:** [AI Features cards](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index) · [AI Usage & AI Logs](/en/latest/ExtNsT3AI/Configuration/AIUsageAndLogs/Index) · [AI Providers in AI Foundation](/en/latest/ExtNsT3AF/Configuration/AIProviders/Index)
+<AccordionGroup>
+<Accordion title="For developers / admins">
+- Each provider has an identifier (for example `my-openai-prod`), an optional embedding model, capabilities (chat, completion, embeddings, vision, streaming, tts) and a temperature.
+- Available adapter types: OpenAI, Anthropic, Ollama, Azure OpenAI, Gemini, OpenRouter, Custom / Other, DeepL Translate, Google Translate, MidJourney, Stability AI, Hugging Face, Meta, Mistral, Open-responses.
+- **Import** (next to *New Provider*) loads providers from another installation. The **Priority** column sets the order of the fallback chain.
+- Details: [AI Foundation > AI Providers](/en/latest/ExtNsT3AF/Configuration/AIProviders/Index).
+</Accordion>
+</AccordionGroup>

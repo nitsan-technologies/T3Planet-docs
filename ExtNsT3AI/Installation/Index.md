@@ -1,186 +1,103 @@
 ---
-title: "Installation"
-description: "This guide helps you install T3AI Premium (EXT:ns_t3ai) on a TYPO3 project for the first time."
+title: "Installation & first setup"
+description: "Install T3AI 14.7.0 and AI Foundation 2.0.6 with Composer or the Extension Manager, then connect a provider with Quick Setup, schedule the site scan and give editors access."
 keywords:
   - "TYPO3"
-  - "T3Planet"
   - "T3AI"
   - "Installation"
-sidebarTitle: "Installation"
+  - "Quick Setup"
+sidebarTitle: "Installation & first setup"
 ---
 
-This guide helps you install **T3AI Premium** (`EXT:ns_t3ai`) on a TYPO3 project for the first time.
+Install T3AI and get it ready in about 15 minutes. You need admin rights. Upgrading from 14.6.1? Use the [Upgrade guide](/en/latest/ExtNsT3AI/UpgradeGuide/Index) instead.
 
-T3AI needs **AI Foundation** (`EXT:ns_t3af`). AI Foundation connects your AI providers (API keys, models, prompts, and shared AI services). Without it, T3AI cannot run.
+## Step 1: Install the extensions
 
-## Quick overview for new customers
+Your developer installs three extensions: **ns_license**, **AI Foundation 2.0.6** and **AI Assistant 14.7.0**. You can also install them from the T3Planet Shop or the Extension Manager. See [License Activation](/en/latest/License/LicenseActivation/Index).
 
-You will install and activate these pieces:
+Then open **Admin Tools > Maintenance > Analyze Database Structure** and click to apply all changes.
 
-1. **T3Planet Shop** (`EXT:ns_license`) — unlocks your Premium download
-2. **T3AI** (`EXT:ns_t3ai`) — the AI Assistant extension
-3. **AI Foundation** (`EXT:ns_t3af`) — shared AI engine used by T3AI
-4. **Database updates** — so TYPO3 creates the required tables
-5. **AI provider setup** — so T3AI can send AI requests
-6. **Final check** — confirm modules load and the license is active
+## Step 2: Run Quick Setup
 
-Follow the steps below in order. Choose **either** Non-Composer **or** Composer in Step 2 — not both.
+1. Open **AI Universe > AI Foundation**.
+2. Click **Quick Setup** (top right).
+3. Follow the steps below. You can click **Skip step** and come back later.
 
-<Info>
-If you are upgrading from an older version (**13.7.0** or earlier) to the latest release,
-follow [Reinstall After Upgrading](/en/latest/ExtNsT3AI/ReInstallEverything/Index) instead of this installation guide.
-</Info>
+**1. Welcome** – shows what will be set up.
 
-## Before you start
+![Quick Setup step 1 Welcome](./images/quick-setup-1.webp)
 
-Make sure you have:
+**2. AI Provider Mode** – choose how you pay for AI. **T3Planet Credits** = easy, no keys. **Your Own API Keys** = you use your own account with OpenAI, Mistral, Gemini…
 
-- Backend access as an administrator
-- Your **T3AI license key** from T3Planet (for Premium)
-- Decided whether your project uses **Composer** or the **TYPO3 Extension Manager**
-- An AI provider account/API key ready (for example OpenAI) for Step 5
+![Quick Setup step 2 AI Provider Mode](./images/quick-setup-2.webp)
 
-## Step 1 — Install the T3Planet Shop
+**3. Connect AI Provider** – only with your own keys: pick the company.
 
-Install the latest version of `EXT:ns_license` before continuing.
+![Quick Setup step 3 Connect AI Provider](./images/quick-setup-3.webp)
 
-The T3Planet Shop controls access to T3Planet Premium packages and is required to download and activate T3AI.
+**4. API Key & Model** – paste your key (the password from the AI company) and pick the AI version. The key is checked.
 
-## Step 2 — Activate the License
+![Quick Setup step 4 API Key & Model](./images/quick-setup-4.webp)
 
-Pick the path that matches your project. For screenshots and all details, see [License Activation](/en/latest/License/LicenseActivation/Index).
+**5. Activate AI Extensions** – switch on **AI Assistant**.
 
-### Non-Composer Installation
+![Quick Setup step 5 Activate AI Extensions](./images/quick-setup-5.webp)
 
-Use this workflow when your project installs T3Planet extensions from the TYPO3 backend. Details: [License Activation — Install via Extension Manager](/en/latest/License/LicenseActivation/Index#install-via-extension-manager).
+**6. Brand Context** – your company name, what you do, who your visitors are and your tone of voice. Every AI text uses this, so it sounds like you.
 
-1. Open **System** → **T3Planet Shop** (TYPO3 v12/v13: **Admin Tools** → **T3Planet Shop**).
-2. Enter your T3AI license key.
-3. Activate the license.
-4. Confirm that the latest T3AI package is downloaded.
-5. Confirm that AI Foundation (`EXT:ns_t3af`) is installed automatically or available after activation.
+![Quick Setup step 6 Brand Context](./images/quick-setup-6.webp)
 
-### Composer Installation
+**7. MCP** – connects outside AI tools. Most sites click **Skip step**.
 
-Use this workflow when your TYPO3 project is managed with Composer. Details: [License Activation — Install via Composer](/en/latest/License/LicenseActivation/Index#install-via-composer).
+**8. Done** – a summary. You go to the **Dashboard**. Its **Setup Checklist** shows what is still missing. More about payment options: [AI providers & credits](/en/latest/ExtNsT3AI/Configuration/AIProviders/Index).
 
-1. Check the T3Planet Composer repository configuration.
-2. Update the `only` parameter so the project can download T3AI:
+## Step 3: Start the background jobs
 
-```json
-"only": [
-  "nitsan/ns-t3ai"
-]
-```
+Without this, the reports say **No scan yet**.
 
-3. Install the T3AI package:
+1. Ask your host to start the TYPO3 Scheduler every 5 minutes (a "cron job").
+2. Open **AI Foundation > Scheduler & CLI** and click **Add Scheduler Task**.
+3. Add **T3AI: Site scan**, running every night.
+4. To see results now, click **Rescan** on any AI Assistant tab.
 
-```bash
-composer require nitsan/ns-t3ai
-```
+Step by step: [Schedulers](/en/latest/ExtNsT3AI/Configuration/SchedulerAndCLI/Index).
 
-4. Verify that the installation completed successfully.
-5. Confirm that AI Foundation (`nitsan/ns-t3af` / `EXT:ns_t3af`) is installed. If it is missing, install it using **Step 3 — Install AI Foundation**.
+## Step 4: Give editors access
 
-Full license activation details: [License Activation](/en/latest/License/LicenseActivation/Index)
+Open **AI Foundation > AI Permissions** and set up each editor group. See [Permissions](/en/latest/ExtNsT3AI/Configuration/Permissions/Index).
 
-## Step 3 — Install AI Foundation
+## Step 5: Optional extras
 
-AI Foundation (`EXT:ns_t3af`) is required before T3AI can be used.
-It provides the shared AI provider configuration, models, API access, logs, and service layer used by T3AI.
+- **Translations**: add a second language to your site (Site Management > Sites > Languages).
+- **AI in the text editor**: see [Content & RTE](/en/latest/ExtNsT3AI/Content/Index).
+- **AI Crawlers**: see [AI Crawlers](/en/latest/ExtNsT3AI/AICrawlers/Index).
+- **Images**: add image sources in the [Media (images) card](/en/latest/ExtNsT3AI/Configuration/AIFeatures/Index#media-images).
 
-If AI Foundation was already installed in Step 2, you can skip to Step 4.
+## Check that it works
 
-**AI Foundation** is the shared AI infrastructure for T3Planet AI Universe extensions.
-Complete the parent setup first, then continue with the remaining T3AI steps below.
+1. Open **AI Universe > AI Assistant**.
+2. Click your home page in the page tree.
+3. The status bar shows **AI provider OK**, the **Scheduler** as scheduled, and a **Scanned** date.
 
-AI Foundation is available from the TYPO3 Extension Repository (TER).
-
-Download / TER page: [https://extensions.typo3.org/extension/ns_t3af](https://extensions.typo3.org/extension/ns_t3af)
-
-### AI Foundation has two provider modes
-
-In **AI Foundation → AI Providers**, choose how T3AI gets AI access:
-
-**Your Own API Keys**
-
-Use this mode when you want to connect your own AI vendor accounts. You store
-and manage your API keys (for example OpenAI, Anthropic, Gemini) in AI
-Foundation and run AI features through those providers.
-
-**T3Planet Credits**
-
-**T3Planet Credits** is T3Planet’s managed AI access for AI Foundation. It lets
-your TYPO3 site use AI features **without storing or managing your own vendor
-API keys**. Your Own API Keys remains the default mode; with T3Planet Credits you pay for usage only.
-
-See [T3Planet Credits](/en/latest/ExtNsT3AF/T3Planet-Credit-System/Index).
-
-### Option 1 — Extension Manager (TER)
-
-1. Open **Admin Tools** → **Extensions**.
-2. Select **Get Extensions**.
-3. Search for `ns_t3af` or **AI Foundation**.
-4. Install and activate the extension.
-5. Flush all TYPO3 caches.
-
-### Option 2 — Composer
-
-If AI Foundation is not already present after installing T3AI, install it with:
+<AccordionGroup>
+<Accordion title="For developers / admins">
+**Composer**
 
 ```bash
-composer require nitsan/ns-t3af
+composer require nitsan/ns-license nitsan/ns-t3af:^2.0.6 nitsan/ns-t3ai:^14.7.0
+vendor/bin/typo3 extension:setup
+vendor/bin/typo3 cache:flush
 ```
 
-Then flush all TYPO3 caches.
+**Cron job and first scan**
 
-Helpful AI Foundation references:
+```bash
+*/5 * * * * /path/to/project/vendor/bin/typo3 scheduler:run
+vendor/bin/typo3 t3af:scan:site --root=1
+```
 
-- [AI Foundation Installation](/en/latest/ExtNsT3AF/Installation/Index)
-- [AI Foundation Configuration](/en/latest/ExtNsT3AF/Configuration/Index)
-- [AI Providers](/en/latest/ExtNsT3AF/Configuration/AIProviders/Index)
-- [T3Planet Credits](/en/latest/ExtNsT3AF/T3Planet-Credit-System/Index)
+`--root` is the uid of your site root page. Create the scheduled task for `t3af:scan:site` in Scheduler & CLI with the same option.
 
-## Step 4 — Run Database Analyzer
-
-After installing the extension, apply all pending database changes:
-
-1. Open **Admin Tools**.
-2. Go to **Maintenance**.
-3. Open **Analyze Database Structure**.
-4. Apply all pending database schema updates.
-
-Run this before using T3AI modules in the TYPO3 backend.
-
-## Step 5 — Configure the AI Provider
-
-After installation:
-
-1. Open **AI Universe > AI Foundation > AI Providers**.
-2. Choose the **AI Provider Mode** and add your provider.
-3. Save the provider and check that it shows **Connected**.
-
-T3AI will not function correctly until AI Foundation has a working AI provider configuration. Step by step: [AI provider & API keys](/en/latest/ExtNsT3AI/Configuration/AIProviders/Index).
-
-## Step 6 — Verify the Installation
-
-Before handing the system to editors, verify that:
-
-- `EXT:ns_t3ai` is installed and active.
-- `EXT:ns_t3af` is installed and active.
-- The T3AI license is active.
-- Database Analyzer changes are applied.
-- The AI provider is configured in AI Foundation.
-- TYPO3 caches are cleared.
-- T3AI backend modules load without errors.
-
-If all items above are true, installation is complete.
-
-## Next steps
-
-1. Set up T3AI in the order shown on [Configuration](/en/latest/ExtNsT3AI/Configuration/Index): provider, AI Features cards, and permissions.
-2. Try a first feature, for example [SEO](/en/latest/ExtNsT3AI/SEO/Index) or [Translation](/en/latest/ExtNsT3AI/Translation/Index).
-
-## 30-day trial and license activation
-
-For license activation and premium installation details, see [License](/en/latest/License/Index).
+**RTE Copilot**: add `RTE.default.preset = nst3ai` to the root page TSconfig.
+</Accordion>
+</AccordionGroup>

@@ -1,44 +1,45 @@
 ---
 title: "Introduction"
-description: "What T3AI (EXT:ns_t3ai) does in the TYPO3 backend, what it needs, and which pages to read first."
+description: "What T3AI 14.7.0 (AI Assistant) does for TYPO3 editors and admins, how it works with AI Foundation 2.0.6, and the main ideas: scan, see, fix with the AI Agent, approve."
 keywords:
   - "TYPO3"
-  - "T3Planet"
   - "T3AI"
   - "Introduction"
 sidebarTitle: "Introduction"
 ---
 
-![T3AI_banner](./images/T3_AI_Banner.webp)
+**T3AI** (called **AI Assistant** in TYPO3) helps you write, improve and translate your website with AI. It works together with **AI Foundation**, where the settings live.
 
-## What does T3AI do?
+## Two places, two jobs
 
-**T3AI** (`EXT:ns_t3ai`), shown in the backend as **AI Assistant**, adds AI tools for editors to the TYPO3 backend:
+| Where | Who | What for |
+|---|---|---|
+| **AI Universe > AI Foundation** | Admins | Set up once: AI services, features, access, background jobs |
+| **AI Universe > AI Assistant** | Editors | Daily work, in four tabs: SEO & AI answers, Translation, Pages, AI Crawlers |
 
-| Area | What you can do |
-|---|---|
-| [Pages](/en/latest/ExtNsT3AI/Pages/Index) | Create pages, blog posts, news, and whole page trees |
-| [SEO](/en/latest/ExtNsT3AI/SEO/Index) | Write meta and Open Graph texts, analyse content, add schema markup, and optimize many pages with [Mass SEO](/en/latest/ExtNsT3AI/MassSEO/Index) |
-| [Content](/en/latest/ExtNsT3AI/Content/Index) | Write and rewrite text in the rich text editor and in content elements |
-| [Translation](/en/latest/ExtNsT3AI/Translation/Index) | Translate pages, content, news, and records, one by one or in bulk |
-| [Media](/en/latest/ExtNsT3AI/Media/Index) | Generate AI images or import free stock images |
-| [Prompts](/en/latest/ExtNsT3AI/Prompts/Index) | Adjust the instructions T3AI sends to the AI |
-| [Ask AI agent](/en/latest/ExtNsT3AI/AskAiAgent/Index) | Run T3AI features from a chat in plain language |
+![AI Universe menu with AI Foundation and AI Assistant](./images/new-16-ai-universe.webp)
 
-## How it fits together
+## How it works
 
-T3AI is a child extension of **AI Foundation** (`EXT:ns_t3af`). AI Foundation holds the AI providers, settings, prompts, permissions, and logs. T3AI adds the editor tools in **AI Universe > AI Assistant** and in the Page module, the rich text editor, and the record forms.
+1. **Check.** T3AI checks your pages in the background. See [Schedulers](/en/latest/ExtNsT3AI/Configuration/SchedulerAndCLI/Index).
+2. **See.** Scores and problems appear on each [page](/en/latest/ExtNsT3AI/PageModule/Index) and in the AI Assistant tabs.
+3. **Fix.** Click **Fix**, **Translate** or **Start**. The [AI Agent](/en/latest/ExtNsT3AI/AskAiAgent/Index) prepares the change.
+4. **Approve.** Pick what you like and click **Apply**. Nothing is saved before that.
 
-## Where to start
+## What you can do
 
-1. Check the [System Requirements](/en/latest/ExtNsT3AI/SystemRequirements/Index).
-2. Follow [Installation](/en/latest/ExtNsT3AI/Installation/Index).
-3. Set up T3AI on [Configuration](/en/latest/ExtNsT3AI/Configuration/Index).
+- Check every page for Google, readability and AI tools, and fix problems → [SEO & AI answers](/en/latest/ExtNsT3AI/SEO/Index)
+- Improve SEO texts on **many pages at once** → [Mass Optimize SEO](/en/latest/ExtNsT3AI/MassSEO/Index)
+- See **which pages need translating**, and translate them → [Translation](/en/latest/ExtNsT3AI/Translation/Index)
+- **Create pages, blog posts, news and whole sections** → [Pages](/en/latest/ExtNsT3AI/Pages/Index)
+- Help ChatGPT & co. read your site, and decide which AI bots may → [AI Crawlers](/en/latest/ExtNsT3AI/AICrawlers/Index)
+- Write and improve text in the editor → [Content & RTE](/en/latest/ExtNsT3AI/Content/Index)
+- **Create images** or find stock photos → [Images](/en/latest/ExtNsT3AI/Media/Index)
 
-Upgrading from an older T3AI version? Read [Reinstall After Upgrading to Extension v14.x.x](/en/latest/ExtNsT3AI/ReInstallEverything/Index) first.
+Coming from 14.6.1? Read [What changed in 14.7.0](/en/latest/ExtNsT3AI/WhatsNew/Index).
 
-## Helpful links
-
-- Product: [t3planet.de/en/t3ai-typo3-extension](https://t3planet.de/en/t3ai-typo3-extension)
-- TYPO3 backend demo: [t3-extension.t3planet.de](https://t3-extension.t3planet.de)
-- Support: [t3planet.de/support](https://t3planet.de/support)
+<AccordionGroup>
+<Accordion title="For developers / admins">
+Extension keys: `ns_t3ai` (AI Assistant) and `ns_t3af` (AI Foundation). AI Foundation holds providers, settings, permissions, prompts, logs and the AI Agent.
+</Accordion>
+</AccordionGroup>

@@ -1,47 +1,69 @@
 ---
-title: "AI Usage & AI Logs"
-description: "Find T3AI requests, tokens, costs, and errors in AI Foundation AI Usage and AI Logs, opened from the AI Usage menu of the AI Assistant module."
+title: "AI Usage, AI Logs & AI Label"
+description: "Monitor T3AI 14.7.0: AI Usage request log with tokens and cost, AI Logs for errors and changes, the AI Foundation Dashboard, and AI Label for EU AI Act disclosure."
 keywords:
   - "TYPO3"
-  - "T3Planet"
   - "T3AI"
   - "AI Usage"
   - "AI Logs"
-sidebarTitle: "AI Usage & AI Logs"
+  - "AI Label"
+sidebarTitle: "AI Usage, Logs & Label"
 ---
 
-T3AI writes its requests and errors to AI Foundation. Open them from the **AI Usage** menu at the top right of the **AI Assistant** module, or directly in **AI Foundation > AI Usage** and **AI Foundation > AI Logs**.
-
-![AI Usage menu in the AI Assistant module with the entries AI Usage and AI Logs](../images/t3ai-ai-usage-menu.webp)
-
-<a id="ai-logs"></a>
-
-## AI Logs
-
-<div className="t3-embed"><iframe src="https://app.supademo.com/embed/cmrbpsdl20frlqmo521y5if8m?utm_source=link" loading="lazy" title="T3AI AI Logs Demo" allow="clipboard-write; fullscreen" frameBorder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe></div>
-
-Events and errors, for example a provider without a required capability.
-
-1. Filter by **Channel**: **AI Assistant Content**, **AI Assistant SEO**, **AI Assistant Translation**, **AI Assistant Media**, **AI Assistant Prompts**, **AI Assistant Bulk Ops**, or **AI Assistant Forms**.
-2. Filter by **Level**: **Error**, **Warning**, or **Info**.
-3. Open an entry to read the details.
-4. Use **Export CSV** to share entries, and **Reset** to clear the filters.
-
-<a id="statistics"></a>
+See what your AI use costs, what went wrong, and which content was made with AI.
 
 ## AI Usage
 
-Request counts, tokens, costs, and the success rate.
+1. Open **AI Universe > AI Foundation**.
+2. At the right of the tab row, open the **AI Usage** menu and click **AI Usage**.
+3. You see every AI request: when, which service, which feature, how many "tokens" (pieces of text the AI read and wrote) and the cost.
+4. Use the filters to narrow the list. **Reset** clears them.
+5. Click **CSV** to download the list as a spreadsheet.
 
-- Filter the **Request Log** by **Module** `ns_t3ai` to list T3AI requests only.
-- Narrow down by **Engine**, **Model**, **Scope** (for example `seo.meta_description`, `content_translate`, `image_generate`), **Request Type**, **Status**, and **User**. **User** shows the source, for example `backend_module`, `agent`, `mcp`, or `cli`.
+![AI Usage](./images/ai-usage.webp)
 
-![AI Usage Request Log filtered by Module ns_t3ai and Status Success, with the totals, the filters, and the request list](../images/t3ai-ai-usage-request-log.webp)
+A failed request shows the reason, for example *rate limit* (too many requests in a short time).
 
-- Switch to **Usage Summary** for totals by provider, model, and extension. **Export Report** downloads the summary.
+## AI Logs
 
-![AI Usage Summary with Usage by Provider, Top Models by Tokens, and Usage by Extension](../images/t3ai-ai-usage-summary.webp)
+1. In the **AI Usage** menu, click **AI Logs**.
+2. You see messages from all AI features: information, warnings and errors.
+3. Filter by area (for example Scheduler or SEO) and by level.
 
-More: [AI Usage & Logs in AI Foundation](/en/latest/ExtNsT3AF/Configuration/AIUsageAndLogs/Index)
+![AI Logs](./images/ai-logs.webp)
 
-**Related:** [AI provider & API keys](/en/latest/ExtNsT3AI/Configuration/AIProviders/Index) · [Scheduler & CLI](/en/latest/ExtNsT3AI/Configuration/SchedulerAndCLI/Index) · [Known Problems](/en/latest/ExtNsT3AI/KnownProblems/Index)
+Old log entries are deleted automatically after 90 days, if the clean-up job runs. See [Schedulers](/en/latest/ExtNsT3AI/Configuration/SchedulerAndCLI/Index#maintenance-and-cleanup).
+
+## Dashboard
+
+**AI Foundation > Dashboard** gives you a quick health check:
+
+- **Setup Checklist** – what is still missing.
+- Provider status – **Active** (working) or **Needs attention**.
+- Costs, number of requests and how many succeeded.
+- Background tasks ([Schedulers](/en/latest/ExtNsT3AI/Configuration/SchedulerAndCLI/Index)).
+
+![AI Foundation Dashboard](./images/af-dashboard.webp)
+
+More: [AI Foundation Dashboard](/en/latest/ExtNsT3AF/Configuration/Dashboard/Index).
+
+## AI Label
+
+EU law (AI Act, Article 50) asks you to be open about content made with AI. **AI Label** helps you with that.
+
+1. Open **AI Foundation > AI Label**.
+2. New AI content appears as **Awaiting review**.
+3. Check it and click to **confirm** it.
+4. If labelling is turned on in **Settings**, visitors see a small "made with AI" note.
+
+![AI Label overview](./images/ai-label.webp)
+
+| Label setting | When on | When off |
+|---|---|---|
+| Show label in the frontend | Visitors see that the content was made with AI | The label is only stored in the backend |
+
+The tiles show **Confirmed**, **Awaiting review**, **Labelled in frontend** and **Not labelled**. Details: [AI Label in AI Foundation](/en/latest/ExtNsT3AF/Configuration/AILabel/Index).
+
+## Good to know
+
+- In 14.6.1, usage and logs were in the AI Assistant. Now they are in AI Foundation.

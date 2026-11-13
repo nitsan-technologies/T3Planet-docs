@@ -81,7 +81,7 @@ Always cross-verify each language endpoint URL from your Personio account. If yo
 
 # Server-Side Cron Job Configuration
 
-Please refer to the official [Typo3 Documentation](https://docs.typo3.org/c/typo3/cms-scheduler/main/en-/us/Installatio/CronJob/Index#unix-mac) for detailed guidance on setting up cron jobs on server.
+Please refer to the official [Typo3 Documentation](https://docs.typo3.org/c/typo3/cms-scheduler/main/en-us/Installation/CronJob/Index.html#unix-mac) for detailed guidance on setting up cron jobs on server.
 
 **Example:**
 

@@ -218,12 +218,11 @@
             "root": "ExtNsT3AI/Index",
             "expanded": false,
             "pages": [
+              "ExtNsT3AI/WhatsNew/Index",
+              "ExtNsT3AI/UpgradeGuide/Index",
               "ExtNsT3AI/Introduction/Index",
-              "ExtNsT3AI/Screenshots/Index",
-              "ExtNsT3AI/VideoTutorials/Index",
               "ExtNsT3AI/SystemRequirements/Index",
               "ExtNsT3AI/Installation/Index",
-              "ExtNsT3AI/ReInstallEverything/Index",
               {
                 "group": "Configuration",
                 "root": "ExtNsT3AI/Configuration/Index",
@@ -232,60 +231,101 @@
                   "ExtNsT3AI/Configuration/AIProviders/Index",
                   "ExtNsT3AI/Configuration/AIFeatures/Index",
                   "ExtNsT3AI/Configuration/Permissions/Index",
-                  "ExtNsT3AI/Configuration/AIUsageAndLogs/Index",
                   "ExtNsT3AI/Configuration/SchedulerAndCLI/Index",
-                  "ExtNsT3AI/Configuration/AgentAndMCP/Index",
+                  "ExtNsT3AI/Configuration/AIUsageAndLogs/Index",
                   "ExtNsT3AI/Configuration/WhereToFindIt/Index"
                 ]
               },
-              "ExtNsT3AI/Pages/Index",
-              {
-                "group": "Translation",
-                "root": "ExtNsT3AI/Translation/Index",
-                "expanded": false,
-                "pages": [
-                  "ExtNsT3AI/Translation/OneClickPageTranslations/Index",
-                  "ExtNsT3AI/Translation/MassTranslation/Index",
-                  "ExtNsT3AI/Translation/RecursiveMassTranslate/Index",
-                  "ExtNsT3AI/Translation/ReTranslatePages/Index",
-                  "ExtNsT3AI/Translation/AutoReTranslatePage/Index",
-                  "ExtNsT3AI/Translation/TranslateContentElements/Index",
-                  "ExtNsT3AI/Translation/NewsTranslation/Index",
-                  "ExtNsT3AI/Translation/RecordsTranslation/Index",
-                  "ExtNsT3AI/Translation/ExtendRecordsTranslation/Index",
-                  "ExtNsT3AI/Translation/LanguageGlossary/Index",
-                  "ExtNsT3AI/Translation/DeepLOfficialGlossary/Index",
-                  "ExtNsT3AI/Translation/ActivateTranslatedContent/Index",
-                  "ExtNsT3AI/Translation/Notes/Index"
-                ]
-              },
+              "ExtNsT3AI/PageModule/Index",
               "ExtNsT3AI/SEO/Index",
               "ExtNsT3AI/MassSEO/Index",
+              "ExtNsT3AI/Translation/Index",
+              "ExtNsT3AI/Pages/Index",
               "ExtNsT3AI/Content/Index",
               "ExtNsT3AI/Media/Index",
+              "ExtNsT3AI/AskAiAgent/Index",
+              "ExtNsT3AI/AICrawlers/Index",
               "ExtNsT3AI/Prompts/Index",
-              {
-                "group": "Ask AI agent",
-                "root": "ExtNsT3AI/AskAiAgent/Index",
-                "expanded": false,
-                "pages": [
-                  "ExtNsT3AI/AskAiAgent/WhereOpens/Index",
-                  "ExtNsT3AI/AskAiAgent/HowItWorks/Index",
-                  "ExtNsT3AI/AskAiAgent/StepByStep/Index",
-                  "ExtNsT3AI/AskAiAgent/Tools/Index",
-                  "ExtNsT3AI/AskAiAgent/ExampleRequests/Index",
-                  "ExtNsT3AI/AskAiAgent/Troubleshooting/Index"
-                ]
-              },
-              "ExtNsT3AI/AISettings/Index",
               "ExtNsT3AI/DPAandGDPR/Index",
-              "ExtNsT3AI/UpgradeGuide/Index",
               "ExtNsT3AI/FAQ/Index",
               "ExtNsT3AI/KnownProblems/Index",
-              "ExtNsT3AI/Appendix/Index",
               "ExtNsT3AI/Support",
               "ExtNsT3AI/BuyNow",
-              "ExtNsT3AI/Releases/Index"
+              {
+                "group": "v14.6.1 (legacy)",
+                "root": "ExtNsT3AI/v14-6-1/Index",
+                "expanded": false,
+                "pages": [
+                  "ExtNsT3AI/v14-6-1/Introduction/Index",
+                  "ExtNsT3AI/v14-6-1/Screenshots/Index",
+                  "ExtNsT3AI/v14-6-1/VideoTutorials/Index",
+                  "ExtNsT3AI/v14-6-1/SystemRequirements/Index",
+                  "ExtNsT3AI/v14-6-1/Installation/Index",
+                  "ExtNsT3AI/v14-6-1/ReInstallEverything/Index",
+                  {
+                    "group": "Configuration",
+                    "root": "ExtNsT3AI/v14-6-1/Configuration/Index",
+                    "expanded": false,
+                    "pages": [
+                      "ExtNsT3AI/v14-6-1/Configuration/AIProviders/Index",
+                      "ExtNsT3AI/v14-6-1/Configuration/AIFeatures/Index",
+                      "ExtNsT3AI/v14-6-1/Configuration/Permissions/Index",
+                      "ExtNsT3AI/v14-6-1/Configuration/AIUsageAndLogs/Index",
+                      "ExtNsT3AI/v14-6-1/Configuration/SchedulerAndCLI/Index",
+                      "ExtNsT3AI/v14-6-1/Configuration/AgentAndMCP/Index",
+                      "ExtNsT3AI/v14-6-1/Configuration/WhereToFindIt/Index"
+                    ]
+                  },
+                  "ExtNsT3AI/v14-6-1/Pages/Index",
+                  {
+                    "group": "Translation",
+                    "root": "ExtNsT3AI/v14-6-1/Translation/Index",
+                    "expanded": false,
+                    "pages": [
+                      "ExtNsT3AI/v14-6-1/Translation/OneClickPageTranslations/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/MassTranslation/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/RecursiveMassTranslate/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/ReTranslatePages/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/AutoReTranslatePage/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/TranslateContentElements/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/NewsTranslation/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/RecordsTranslation/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/ExtendRecordsTranslation/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/LanguageGlossary/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/DeepLOfficialGlossary/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/ActivateTranslatedContent/Index",
+                      "ExtNsT3AI/v14-6-1/Translation/Notes/Index"
+                    ]
+                  },
+                  "ExtNsT3AI/v14-6-1/SEO/Index",
+                  "ExtNsT3AI/v14-6-1/MassSEO/Index",
+                  "ExtNsT3AI/v14-6-1/Content/Index",
+                  "ExtNsT3AI/v14-6-1/Media/Index",
+                  "ExtNsT3AI/v14-6-1/Prompts/Index",
+                  {
+                    "group": "Ask AI agent",
+                    "root": "ExtNsT3AI/v14-6-1/AskAiAgent/Index",
+                    "expanded": false,
+                    "pages": [
+                      "ExtNsT3AI/v14-6-1/AskAiAgent/WhereOpens/Index",
+                      "ExtNsT3AI/v14-6-1/AskAiAgent/HowItWorks/Index",
+                      "ExtNsT3AI/v14-6-1/AskAiAgent/StepByStep/Index",
+                      "ExtNsT3AI/v14-6-1/AskAiAgent/Tools/Index",
+                      "ExtNsT3AI/v14-6-1/AskAiAgent/ExampleRequests/Index",
+                      "ExtNsT3AI/v14-6-1/AskAiAgent/Troubleshooting/Index"
+                    ]
+                  },
+                  "ExtNsT3AI/v14-6-1/AISettings/Index",
+                  "ExtNsT3AI/v14-6-1/DPAandGDPR/Index",
+                  "ExtNsT3AI/v14-6-1/UpgradeGuide/Index",
+                  "ExtNsT3AI/v14-6-1/FAQ/Index",
+                  "ExtNsT3AI/v14-6-1/KnownProblems/Index",
+                  "ExtNsT3AI/v14-6-1/Appendix/Index",
+                  "ExtNsT3AI/v14-6-1/Support",
+                  "ExtNsT3AI/v14-6-1/BuyNow",
+                  "ExtNsT3AI/v14-6-1/Releases/Index"
+                ]
+              }
             ]
           },
           {
@@ -3999,11 +4039,11 @@
     },
     {
       "source": "/ExtNsT3AI/AISettings/index.html",
-      "destination": "/ExtNsT3AI/AISettings/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AISettings/Index"
     },
     {
       "source": "/ExtNsT3AI/Appendix/index.html",
-      "destination": "/ExtNsT3AI/Appendix/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Appendix/Index"
     },
     {
       "source": "/ExtNsT3AI/Configuration/index.html",
@@ -4047,7 +4087,7 @@
     },
     {
       "source": "/ExtNsT3AI/Releases/index.html",
-      "destination": "/ExtNsT3AI/Releases/Index"
+      "destination": "/ExtNsT3AI/WhatsNew/Index"
     },
     {
       "source": "/ExtNsT3AI/SEO/index.html",
@@ -4055,7 +4095,7 @@
     },
     {
       "source": "/ExtNsT3AI/Screenshots/index.html",
-      "destination": "/ExtNsT3AI/Screenshots/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Screenshots/Index"
     },
     {
       "source": "/ExtNsT3AI/SystemRequirements/index.html",
@@ -4075,7 +4115,7 @@
     },
     {
       "source": "/ExtNsT3AI/VideoTutorials/index.html",
-      "destination": "/ExtNsT3AI/VideoTutorials/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/VideoTutorials/Index"
     },
     {
       "source": "/ExtNsT3AL/AILocalization/index.html",
@@ -5275,59 +5315,59 @@
     },
     {
       "source": "/ExtNsT3AI/ReInstallEverything/index.html",
-      "destination": "/ExtNsT3AI/ReInstallEverything/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/ReInstallEverything/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/OneClickPageTranslations/index.html",
-      "destination": "/ExtNsT3AI/Translation/OneClickPageTranslations/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/OneClickPageTranslations/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/MassTranslation/index.html",
-      "destination": "/ExtNsT3AI/Translation/MassTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/MassTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/RecursiveMassTranslate/index.html",
-      "destination": "/ExtNsT3AI/Translation/RecursiveMassTranslate/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecursiveMassTranslate/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ReTranslatePages/index.html",
-      "destination": "/ExtNsT3AI/Translation/ReTranslatePages/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ReTranslatePages/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/AutoReTranslatePage/index.html",
-      "destination": "/ExtNsT3AI/Translation/AutoReTranslatePage/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/AutoReTranslatePage/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/TranslateContentElements/index.html",
-      "destination": "/ExtNsT3AI/Translation/TranslateContentElements/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/TranslateContentElements/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/NewsTranslation/index.html",
-      "destination": "/ExtNsT3AI/Translation/NewsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/NewsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/RecordsTranslation/index.html",
-      "destination": "/ExtNsT3AI/Translation/RecordsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecordsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ExtendRecordsTranslation/index.html",
-      "destination": "/ExtNsT3AI/Translation/ExtendRecordsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ExtendRecordsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/LanguageGlossary/index.html",
-      "destination": "/ExtNsT3AI/Translation/LanguageGlossary/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/LanguageGlossary/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/DeepLOfficialGlossary/index.html",
-      "destination": "/ExtNsT3AI/Translation/DeepLOfficialGlossary/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/DeepLOfficialGlossary/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ActivateTranslatedContent/index.html",
-      "destination": "/ExtNsT3AI/Translation/ActivateTranslatedContent/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ActivateTranslatedContent/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/Notes/index.html",
-      "destination": "/ExtNsT3AI/Translation/Notes/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/Notes/Index"
     },
     {
       "source": "/ExtNsT3AI/MassSEO/index.html",
@@ -10487,19 +10527,19 @@
     },
     {
       "source": "/ExtNsT3AI/AISettings/Index.html",
-      "destination": "/ExtNsT3AI/AISettings/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AISettings/Index"
     },
     {
       "source": "/ExtNsT3AI/AISettings.html",
-      "destination": "/ExtNsT3AI/AISettings/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AISettings/Index"
     },
     {
       "source": "/ExtNsT3AI/Appendix/Index.html",
-      "destination": "/ExtNsT3AI/Appendix/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Appendix/Index"
     },
     {
       "source": "/ExtNsT3AI/Appendix.html",
-      "destination": "/ExtNsT3AI/Appendix/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Appendix/Index"
     },
     {
       "source": "/ExtNsT3AI/BuyNow.html",
@@ -10587,11 +10627,11 @@
     },
     {
       "source": "/ExtNsT3AI/Releases/Index.html",
-      "destination": "/ExtNsT3AI/Releases/Index"
+      "destination": "/ExtNsT3AI/WhatsNew/Index"
     },
     {
       "source": "/ExtNsT3AI/Releases.html",
-      "destination": "/ExtNsT3AI/Releases/Index"
+      "destination": "/ExtNsT3AI/WhatsNew/Index"
     },
     {
       "source": "/ExtNsT3AI/SEO/Index.html",
@@ -10603,11 +10643,11 @@
     },
     {
       "source": "/ExtNsT3AI/Screenshots/Index.html",
-      "destination": "/ExtNsT3AI/Screenshots/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Screenshots/Index"
     },
     {
       "source": "/ExtNsT3AI/Screenshots.html",
-      "destination": "/ExtNsT3AI/Screenshots/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Screenshots/Index"
     },
     {
       "source": "/ExtNsT3AI/Support.html",
@@ -10639,11 +10679,11 @@
     },
     {
       "source": "/ExtNsT3AI/VideoTutorials/Index.html",
-      "destination": "/ExtNsT3AI/VideoTutorials/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/VideoTutorials/Index"
     },
     {
       "source": "/ExtNsT3AI/VideoTutorials.html",
-      "destination": "/ExtNsT3AI/VideoTutorials/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/VideoTutorials/Index"
     },
     {
       "source": "/ExtNsT3AL/AILocalization/Index.html",
@@ -13483,107 +13523,107 @@
     },
     {
       "source": "/ExtNsT3AI/Translation/OneClickPageTranslations/Index.html",
-      "destination": "/ExtNsT3AI/Translation/OneClickPageTranslations/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/OneClickPageTranslations/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/OneClickPageTranslations.html",
-      "destination": "/ExtNsT3AI/Translation/OneClickPageTranslations/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/OneClickPageTranslations/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/MassTranslation/Index.html",
-      "destination": "/ExtNsT3AI/Translation/MassTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/MassTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/MassTranslation.html",
-      "destination": "/ExtNsT3AI/Translation/MassTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/MassTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/RecursiveMassTranslate/Index.html",
-      "destination": "/ExtNsT3AI/Translation/RecursiveMassTranslate/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecursiveMassTranslate/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/RecursiveMassTranslate.html",
-      "destination": "/ExtNsT3AI/Translation/RecursiveMassTranslate/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecursiveMassTranslate/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ReTranslatePages/Index.html",
-      "destination": "/ExtNsT3AI/Translation/ReTranslatePages/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ReTranslatePages/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ReTranslatePages.html",
-      "destination": "/ExtNsT3AI/Translation/ReTranslatePages/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ReTranslatePages/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/AutoReTranslatePage/Index.html",
-      "destination": "/ExtNsT3AI/Translation/AutoReTranslatePage/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/AutoReTranslatePage/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/AutoReTranslatePage.html",
-      "destination": "/ExtNsT3AI/Translation/AutoReTranslatePage/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/AutoReTranslatePage/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/TranslateContentElements/Index.html",
-      "destination": "/ExtNsT3AI/Translation/TranslateContentElements/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/TranslateContentElements/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/TranslateContentElements.html",
-      "destination": "/ExtNsT3AI/Translation/TranslateContentElements/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/TranslateContentElements/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/NewsTranslation/Index.html",
-      "destination": "/ExtNsT3AI/Translation/NewsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/NewsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/NewsTranslation.html",
-      "destination": "/ExtNsT3AI/Translation/NewsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/NewsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/RecordsTranslation/Index.html",
-      "destination": "/ExtNsT3AI/Translation/RecordsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecordsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/RecordsTranslation.html",
-      "destination": "/ExtNsT3AI/Translation/RecordsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecordsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ExtendRecordsTranslation/Index.html",
-      "destination": "/ExtNsT3AI/Translation/ExtendRecordsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ExtendRecordsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ExtendRecordsTranslation.html",
-      "destination": "/ExtNsT3AI/Translation/ExtendRecordsTranslation/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ExtendRecordsTranslation/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/LanguageGlossary/Index.html",
-      "destination": "/ExtNsT3AI/Translation/LanguageGlossary/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/LanguageGlossary/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/LanguageGlossary.html",
-      "destination": "/ExtNsT3AI/Translation/LanguageGlossary/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/LanguageGlossary/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/DeepLOfficialGlossary/Index.html",
-      "destination": "/ExtNsT3AI/Translation/DeepLOfficialGlossary/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/DeepLOfficialGlossary/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/DeepLOfficialGlossary.html",
-      "destination": "/ExtNsT3AI/Translation/DeepLOfficialGlossary/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/DeepLOfficialGlossary/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ActivateTranslatedContent/Index.html",
-      "destination": "/ExtNsT3AI/Translation/ActivateTranslatedContent/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ActivateTranslatedContent/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/ActivateTranslatedContent.html",
-      "destination": "/ExtNsT3AI/Translation/ActivateTranslatedContent/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ActivateTranslatedContent/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/Notes/Index.html",
-      "destination": "/ExtNsT3AI/Translation/Notes/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/Notes/Index"
     },
     {
       "source": "/ExtNsT3AI/Translation/Notes.html",
-      "destination": "/ExtNsT3AI/Translation/Notes/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/Notes/Index"
     },
     {
       "source": "/ExtNsT3AI/MassSEO/Index.html",
@@ -14155,11 +14195,11 @@
     },
     {
       "source": "/ExtNsT3AI/ReInstallEverything/Index.html",
-      "destination": "/ExtNsT3AI/ReInstallEverything/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/ReInstallEverything/Index"
     },
     {
       "source": "/ExtNsT3AI/ReInstallEverything.html",
-      "destination": "/ExtNsT3AI/ReInstallEverything/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/ReInstallEverything/Index"
     },
     {
       "source": "/ExtNsT3AI/UpdateGuide/Index",
@@ -14255,15 +14295,15 @@
     },
     {
       "source": "/ExtNsT3AI/Configuration/AgentAndMCP.html",
-      "destination": "/ExtNsT3AI/Configuration/AgentAndMCP/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Configuration/AgentAndMCP/Index"
     },
     {
       "source": "/ExtNsT3AI/Configuration/AgentAndMCP/Index.html",
-      "destination": "/ExtNsT3AI/Configuration/AgentAndMCP/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Configuration/AgentAndMCP/Index"
     },
     {
       "source": "/ExtNsT3AI/Configuration/AgentAndMCP/index.html",
-      "destination": "/ExtNsT3AI/Configuration/AgentAndMCP/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/Configuration/AgentAndMCP/Index"
     },
     {
       "source": "/ExtNsT3AI/Configuration/WhereToFindIt.html",
@@ -14291,75 +14331,75 @@
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/WhereOpens.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/WhereOpens/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/WhereOpens/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/WhereOpens/Index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/WhereOpens/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/WhereOpens/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/WhereOpens/index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/WhereOpens/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/WhereOpens/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/HowItWorks.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/HowItWorks/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/HowItWorks/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/HowItWorks/Index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/HowItWorks/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/HowItWorks/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/HowItWorks/index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/HowItWorks/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/HowItWorks/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/StepByStep.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/StepByStep/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/StepByStep/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/StepByStep/Index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/StepByStep/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/StepByStep/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/StepByStep/index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/StepByStep/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/StepByStep/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/Tools.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/Tools/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Tools/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/Tools/Index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/Tools/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Tools/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/Tools/index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/Tools/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Tools/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/ExampleRequests.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/ExampleRequests/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/ExampleRequests/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/ExampleRequests/Index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/ExampleRequests/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/ExampleRequests/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/ExampleRequests/index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/ExampleRequests/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/ExampleRequests/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/Troubleshooting.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/Troubleshooting/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Troubleshooting/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/Troubleshooting/Index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/Troubleshooting/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Troubleshooting/Index"
     },
     {
       "source": "/ExtNsT3AI/AskAiAgent/Troubleshooting/index.html",
-      "destination": "/ExtNsT3AI/AskAiAgent/Troubleshooting/Index"
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Troubleshooting/Index"
     },
     {
       "source": "/ExtNsT3AF/AIUsageAndLogs/Index",
@@ -14424,6 +14464,110 @@
     {
       "source": "/ExtNsT3AA/AskAiAgent/Troubleshooting/index.html",
       "destination": "/ExtNsT3AA/AskAiAgent/Troubleshooting/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Releases/Index",
+      "destination": "/ExtNsT3AI/WhatsNew/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Screenshots/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Screenshots/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/VideoTutorials/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/VideoTutorials/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/ReInstallEverything/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/ReInstallEverything/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Configuration/AgentAndMCP/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Configuration/AgentAndMCP/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/OneClickPageTranslations/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/OneClickPageTranslations/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/MassTranslation/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/MassTranslation/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/RecursiveMassTranslate/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecursiveMassTranslate/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/ReTranslatePages/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ReTranslatePages/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/AutoReTranslatePage/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/AutoReTranslatePage/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/TranslateContentElements/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/TranslateContentElements/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/NewsTranslation/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/NewsTranslation/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/RecordsTranslation/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/RecordsTranslation/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/ExtendRecordsTranslation/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ExtendRecordsTranslation/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/LanguageGlossary/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/LanguageGlossary/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/DeepLOfficialGlossary/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/DeepLOfficialGlossary/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/ActivateTranslatedContent/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/ActivateTranslatedContent/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Translation/Notes/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Translation/Notes/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AskAiAgent/WhereOpens/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/WhereOpens/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AskAiAgent/HowItWorks/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/HowItWorks/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AskAiAgent/StepByStep/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/StepByStep/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AskAiAgent/Tools/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Tools/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AskAiAgent/ExampleRequests/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/ExampleRequests/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AskAiAgent/Troubleshooting/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AskAiAgent/Troubleshooting/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/AISettings/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/AISettings/Index"
+    },
+    {
+      "source": "/ExtNsT3AI/Appendix/Index",
+      "destination": "/ExtNsT3AI/v14-6-1/Appendix/Index"
     }
   ],
   "description": "Official T3Planet documentation for TYPO3 extensions, templates, AI solutions, licensing, and installation guides.",
