@@ -271,3 +271,14 @@ Append one entry per production release.
 - QA: `mintlify validate` pass; 0 missing nav files, 0 broken internal links/images (3,486 refs); all 825 previously live URLs resolve (page or redirect); 76/76 Supademos on changed pages load; content markers on docs.t3planet.de and t3planet.mintlify.app; old UpdateGuide/UpdateVersion and `.html` URLs redirect correctly; 71/71 T3AI + License pages 200; sitemap 899 URLs incl. 7 AskAiAgent + 8 Configuration, UpdateGuide gone; `_llms` T3AI index 51 pages; live browser QA 51 changed pages × (desktop light/dark, mobile light, tablet dark) = 204 runs, 0 problems; search finds "Ask AI agent"; homepage 852
 - Warnings: `License/UpdateVersion/CheckNewVersion/Index.md` has no frontmatter `description` (pre-existing on live); T3AI Pages and several Translation pages again contain older 2025 Supademos next to the newer TSR demos (content based on the previous live version, not on the 2026-10-12 local Supademo cleanup)
 - Final status: PASS WITH NON-BLOCKING WARNINGS
+
+### 2026-11-13 — T3AI 14.7 current docs + v14.6.1 legacy tree, Personio scheduler link
+- Authorization: operator said `Start the deployment process`
+- Commit: `d2f44bc` by Nitsan `<sanjay@nitsantech.com>` (461 files; `5cba3db..d2f44bc`)
+- Scope: T3AI restructure — current AI Assistant pages (WhatsNew, PageModule, AICrawlers, hub AskAiAgent/Translation, refreshed Configuration/Content/etc.) plus `ExtNsT3AI/v14-6-1` legacy tree; `docs.json` AI Assistant nav + ExtNsT3AI redirects; Personio scheduler docs URL `en-/us/Installatio` → `en-us/Installation`; stats 898 pages / 70 products
+- Excluded: `docs-master/`, `workshops/`, `backup/`, `scripts/**` QA artifacts
+- Backup: `backup/pre-deployment-20261113-130550/`
+- Push remote: `origin` → `nitsan-technologies/T3Planet-docs` (`master`), no force; local and origin in sync before commit (0/0)
+- Mintlify: Git `nitsan-technologies/t3planet-docs` · `master`; deployment_status `live` for `d2f44bc`
+- QA: `mintlify validate` pass (Node 20); live WhatsNew / PageModule / AICrawlers / AskAiAgent / v14-6-1 Introduction + AISettings 200 with content markers; sitemap includes new paths; Personio page has fixed scheduler link (no `en-/us`); homepage 898; origin WhatsNew matches
+- Final status: PASS
