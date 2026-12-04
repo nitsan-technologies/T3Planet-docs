@@ -4,6 +4,20 @@ Append one entry per production release.
 
 ---
 
+## 2026-12-04 — Remove top Playbook announcement banner
+
+- **Status:** PASS
+- **Commit:** `69b3584` — docs: remove top Playbook announcement banner
+- **Author:** Nitsan <sanjay@nitsantech.com>
+- **Remote:** origin → nitsan-technologies/T3Planet-docs (`master`)
+- **Included:** `docs.json` (removed `banner`); pre-commit also refreshed `_static/t3-stats.json` + `_static/t3-stats-inline.js`
+- **Excluded:** docs-master/, workshops/, backup/
+- **Validate:** mintlify validate PASS (ran on Node 22; Node 20 not installed in this environment)
+- **Mintlify:** Git source `nitsan-technologies/t3planet-docs` `master`; deployment_status for `69b3584` → live
+- **Live QA:** Homepage 200; “Free for TYPO3 teams” / blue top bar absent on docs.t3planet.de and t3planet.mintlify.app; dark mode toggle still works; no hostname/SSL changes
+
+---
+
 
 ## 2026-09-28 — TonicTypes 2.2.x + AI Foundation dependency
 
