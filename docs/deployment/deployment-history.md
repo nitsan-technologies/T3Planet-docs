@@ -4,6 +4,20 @@ Append one entry per production release.
 
 ---
 
+## 2026-12-08 — License activation free vs premium Composer note
+
+- **Status:** PASS
+- **Commit:** `a9ebe87` — docs: clarify free vs premium Composer install on license activation
+- **Author:** Nitsan <sanjay@nitsantech.com>
+- **Remote:** origin → nitsan-technologies/T3Planet-docs (`master`)
+- **Included:** `License/LicenseActivation/Index.md`; pre-commit refreshed `_static/t3-stats.json` + `_static/t3-stats-inline.js`
+- **Excluded:** docs-master/, workshops/, backup/
+- **Validate:** mintlify validate PASS (Node 20.20.2)
+- **Mintlify:** Git source org repo `master`; deployment_status for `a9ebe87` → live
+- **Live QA:** New “free or premium version” Warning + switch steps present on docs.t3planet.de and t3planet.mintlify.app (HTML after hard load; `.md` alternate also updated); Playbook top banner still absent; no hostname/SSL changes
+
+---
+
 ## 2026-12-04 — Remove top Playbook announcement banner
 
 - **Status:** PASS
