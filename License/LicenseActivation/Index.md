@@ -131,6 +131,40 @@ If you don’t know the exact ``<PACKAGE-NAME>``, check the **composer.json** fi
 "name": "nitsan/ns-t3ai"
 ```
 
+<Warning>
+**How to check if the free or premium version is installed**
+
+If your license is active but the extension still shows "Free" or "Trial expired", the free version may be installed. To check:
+
+1. Open the `composer.json` file in the root folder of your project.
+2. Find the `repositories` section with the URL `https://composer.t3planet.cloud`.
+3. Check the `only` list:
+   - If your extension's package name is listed (for example `nitsan/ns-news-comments`), the **premium** version is installed.
+   - If it is not listed, or there is no T3Planet repository, the **free** version is installed.
+
+Example of a premium setup:
+
+```json wrap
+"repositories": {
+    "t3planet": {
+        "type": "composer",
+        "url": "https://composer.t3planet.cloud",
+        "only": ["nitsan/ns-news-comments"]
+    }
+}
+```
+
+**Switch to the premium version**
+
+1. Run the command below in your project folder. Replace `nitsan/ns-news-comments` with your extension's package name. Use hyphens (`-`), not underscores (`_`).
+
+   ```bash wrap
+   composer config repositories.t3planet '{"type":"composer","url":"https://composer.t3planet.cloud","only":["nitsan/ns-news-comments"]}'
+   ```
+
+2. Reinstall the extension with Composer.
+</Warning>
+
 ```bash
 composer config http-basic.composer.t3planet.cloud <USERNAME> <LICENSE-KEY>
 ```
